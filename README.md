@@ -38,10 +38,6 @@ Multi-material athermal topology optimization (Si / SiO2 / Polymer). 99.6% reduc
 
 Hierarchical 64x64 photonic neural network: 96.94% accuracy on digits dataset with 5.2x device count reduction vs. Clements architecture.
 
-## Scaling Roadmap
-
-![DOF Scaling Roadmap](figs/scaling_dof_roadmap.png)
-
 ## Results
 
 | Metric | Achieved |
