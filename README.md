@@ -69,9 +69,47 @@ Our photonic chip sits in the bottom-left corner: lowest power, competitive radi
 | Flatness ratio | 0.92 |
 | 64x64 device count reduction | 5.2x vs. Clements architecture |
 
+## Why Photonic
+
+Electronic AI chips store information as charge on transistor gates. A single cosmic ray can flip those charges, corrupting weights or activations mid-inference. In LEO, this happens roughly once per day per chip. The standard fix is triple modular redundancy: three copies of everything, 3x the hardware, 3x the power.
+
+Photonic chips encode information as the phase and amplitude of light propagating through silicon waveguides. There is no stored charge to flip. A cosmic ray passes through the waveguide and the light doesn't notice. This is not radiation shielding or error correction. It is a fundamental property of the physics.
+
+## Target Missions
+
+| Mission Profile | Why Photonic AI Matters |
+|----------------|----------------------|
+| Mars surface autonomy | 4-24 minute comms delay makes real-time Earth control impossible. Rover needs onboard AI for hazard avoidance and science target selection. Power budget: ~100W total for the entire rover. |
+| LEO constellation edge AI | Thousands of small satellites need onboard image classification to downlink only useful data. 5-15W per satellite, 15-year lifetime, no servicing. |
+| Lunar Gateway | Autonomous rendezvous and docking in cislunar space. Radiation environment is unshielded by Earth's magnetosphere. |
+| Europa lander | Extreme radiation (5.4 Mrad over mission), extreme cold (100 K surface), no real-time communication. The lander must decide what to study on its own. |
+| Deep space probes | Voyager-class missions where the processor must work for decades with zero maintenance at microwatt power. |
+
+## Fabrication
+
+- **Platform:** 220nm silicon-on-insulator (SOI), C-band (1550 nm)
+- **Foundry compatible:** AIM Photonics multi-project wafer runs (Albany, NY)
+- **Design region:** 100x100 pixels at 30 px/um = 3.3 x 3.3 um per 2x2 block
+- **Morphological robustness:** designs validated against ±50nm and ±100nm fabrication variation (erosion, dilation, opening, closing)
+- **Binary topology:** final designs are fully binarized (Si or SiO2), no greyscale lithography required
+
+## References
+
+The physics and validation in this work build on peer-reviewed results:
+
+| Claim | Supporting Reference |
+|-------|---------------------|
+| Photonic ICs survive space radiation | Tzintzarov et al., "Space-qualifying silicon photonic modulators and circuits," *Science Advances* 10, eadi9171 (2024). 325 days on ISS, no measurable degradation. |
+| Inverse-designed PNNs achieve high density | Kottapalli et al., "Inverse-designed nanophotonic neural network accelerators," *Nature Communications* (2026). 400M parameters/mm2. |
+| Thermo-optic coefficient of silicon | Cocorullo et al., *J. Appl. Phys.* 86, 3281 (1999). dn/dT = 1.86 x 10^-4 K^-1. |
+| Photoelastic tensor of silicon | Biegelsen, *Phys. Rev. B* 9(5), 2635 (1974). p11 = -0.094, p12 = 0.017. |
+| Film stress from CTE mismatch | Stoney, *Proc. R. Soc. Lond. A* 82, 172 (1909). |
+| Waveguide sensitivity | Bogaerts & Chrostowski, *Laser Photonics Rev.* 12 (2018). |
+| SPENVIS orbital radiation model | ESA SPENVIS (spenvis.oma.be). Standard tool for mission radiation environment modeling. |
+
 ## Related
 
-**[Aether Engine](https://github.com/venticedlatte/aether-engine)** - Coupled multiphysics solver for photonic ICs under extreme environments (hypersonic, cryogenic, radiation, orbital thermal cycling). Open source, Apache 2.0.
+[Aether Engine](https://github.com/venticedlatte/aether-engine) - Coupled multiphysics solver for photonic ICs under extreme environments (hypersonic, cryogenic, radiation, orbital thermal cycling). Open source, Apache 2.0.
 
 ## License
 
