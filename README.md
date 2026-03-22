@@ -26,11 +26,11 @@ Real optimized silicon photonic structures from Phase 1 (2x2) and Phase 2 (4x4) 
 
 Monte Carlo radiation analysis across 9 dose levels (90 simulations). ISS-validated: 0.02% degradation prediction consistent with measured flight data.
 
-## Competitive Landscape
+## Athermal Design
 
-![Competitive Landscape](figs/scaling_competitive_landscape.png)
+![Athermal Topology Optimization](figs/athermal_multimat.png)
 
-Every photonic computing company targets data centers. Nobody occupies the space-qualified, radiation-tolerant quadrant.
+Multi-material athermal topology optimization (Si / SiO2 / Polymer). 99.6% reduction in effective thermo-optic coefficient — thermally stable without active heater compensation.
 
 ## 64x64 Cascade Inference
 
