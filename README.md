@@ -4,7 +4,6 @@
 
 Photonic neural network chip that does AI inference using light instead of electrons. Matrix multiplication at the speed of light, 1/860th the power of an ARM Cortex-M4F, and inherently radiation-tolerant because photons don't care about cosmic rays.
 
-Every photonic computing startup ($4.4B Lightmatter, $3.75B Ayar Labs, $100M Luminous) targets data centers. Nobody builds photonic AI for space. We do.
 
 Patent pending: *Geometry-Protected Photonic Metamaterial Interconnects* (U.S. Provisional Application No. 63/987,333).
 
