@@ -9,35 +9,47 @@ Patent pending: *Geometry-Protected Photonic Metamaterial Interconnects* (U.S. P
 
 ---
 
-## Performance Dashboard
+## Power: 860x Reduction
 
-![Master Performance Dashboard](figs/pnn_master_dashboard.png)
+![Power Comparison](figs/fig_power_comparison.png)
 
-96.7% classification accuracy on Iris dataset. 860x power reduction vs. ARM Cortex-M4F (129.5 pJ vs. 111,370 pJ per inference). Component library with 7 inverse-designed building blocks on 220nm SOI.
+129.5 pJ per inference vs. 111,370 pJ for an ARM Cortex-M4F. Three orders of magnitude less energy — critical when your power budget is a solar panel.
 
-## Inverse-Designed Topologies
+## Inverse-Designed Topology
 
-![Optimized Silicon Topologies](figs/demo_topology_comparison.png)
+![Optimized Topology](figs/fig_topology_2x2.png)
 
-Real optimized silicon photonic structures. Phase 1: 2x2 Hadamard matrix multiplier (100x100 pixels, 59% fill). Phase 2: 4x4 blocks (160x160 pixels). These are not hand-designed waveguides — every pixel is placed by adjoint-method topology optimization against a fabrication robustness objective.
+2x2 Hadamard matrix multiplier: 100x100 pixel design region on 220nm SOI. Every pixel placed by adjoint-method topology optimization against a fabrication robustness objective. Not hand-designed waveguides — computationally optimal photonic structures.
 
 ## Radiation Tolerance — Validated Against ISS Flight Data
 
-![Radiation Tolerance Analysis](figs/demo_radiation_detail.png)
+![Radiation Tolerance](figs/fig_radiation_tolerance.png)
 
-Monte Carlo radiation analysis: 90 simulations across 9 dose levels (0–150 krad). Our model predicts 0.02% degradation at 10 krad — consistent with NASA ISS measurements showing no degradation after 1 year of on-orbit exposure. At 15-year LEO cumulative dose, electronic CMOS suffers 20.6% failure rate. Our photonic chip: 0.34%.
+Monte Carlo radiation analysis: 90 simulations across 9 dose levels (0–150 krad). Our model predicts 0.02% degradation at 10 krad — consistent with NASA ISS measurements showing no degradation after 1 year of on-orbit exposure. Fidelity stays above 99% even at 150 krad.
+
+## SEU Reliability: Electronic vs Photonic
+
+![SEU Comparison](figs/fig_seu_comparison.png)
+
+At 15-year LEO mission duration, electronic 28nm CMOS suffers 20.6% catastrophic failure rate from single-event upsets. Our photonic chip: 0.34% graceful degradation. Photons don't flip bits.
+
+## Classification
+
+![Confusion Matrix](figs/fig_confusion_matrix.png)
+
+96.7% accuracy on Iris dataset (30 test samples). Single misclassification: one Versicolor classified as Virginica — the two hardest-to-separate classes in the dataset.
 
 ## Athermal Design
 
-![Athermal Topology Optimization](figs/athermal_multimat.png)
+![Athermal Convergence](figs/fig_athermal_convergence.png)
 
-Multi-material topology optimization (Si / SiO2 / Polymer) drives the effective thermo-optic coefficient to zero. 99.6% reduction in dn_eff/dT — the chip is thermally stable across orbital temperature swings without active heater compensation. This eliminates the biggest power draw in conventional photonic circuits.
+Multi-material topology optimization (Si / SiO2 / Polymer) drives the effective thermo-optic coefficient from 1.86e-4 K^-1 down to < 1e-6 K^-1. 99.6% reduction — thermally stable across orbital temperature swings (-170C to +120C) without active heater compensation.
 
-## 64x64 Cascade Inference
+## Flight Hardware Landscape
 
-![64x64 PNN Inference](figs/pnn_64x64_inference.png)
+![Flight Comparison](figs/fig_flight_comparison.png)
 
-Hierarchical 64x64 photonic neural network on digits dataset. 96.94% test accuracy. 5.2x fewer devices than the standard Clements MZI mesh architecture (768 vs. 4,032 components). Reconstruction error: 4.3e-08 (Clements) vs. 1.4e+00 (hierarchical blocks) — we trade per-block fidelity for massive hardware reduction while maintaining classification accuracy.
+Our photonic chip sits in the bottom-left corner: lowest power, competitive radiation tolerance. Every other flight processor trades power for rad-hardness. We get both.
 
 ---
 
