@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "coturnyx-engine"
+version = "2.1.0"
+description = "Inverse-designed photonic neural network engine for autonomous spacecraft"
+authors = [
+    { name = "Carmen Mitchell" },
+]
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+
+dependencies = [
+    "numpy>=1.24.0",
+    "scipy>=1.10.0",
+    "autograd>=1.7",
+    "matplotlib>=3.7.0",
+]
+
+[project.optional-dependencies]
+meep = [
+    # pymeep must be installed via conda-forge, not pip:
+    #   conda install -c conda-forge pymeep
+]
+ml = [
+    "jax>=0.4",
+    "jaxlib>=0.4",
+    "optax>=0.2",
+]
+fab = [
+    "scikit-learn>=1.3",
+    "gdstk>=0.9.0",
+]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov",
+]
+all = [
+    "coturnyx-engine[ml,fab,dev]",
+]
+
+[project.scripts]
+coturnyx = "engine.components.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["engine*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"

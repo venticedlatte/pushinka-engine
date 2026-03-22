@@ -1,0 +1,108 @@
+# =============================================================
+# PUSHINKA ENGINE — PUBLIC REPO FILTER
+# =============================================================
+# BLOCK EVERYTHING by default, then ALLOW only safe outputs.
+# Source code, algorithms, and design files NEVER leave this machine.
+# =============================================================
+
+# Block everything first
+*
+
+# ---- ALLOW: Repo metadata ----
+!.gitignore
+!LICENSE
+!README.md
+!EVIDENCE.md
+!RUNBOOK.md
+!pyproject.toml
+
+# ---- ALLOW: Published figures (PNG only, no raw data) ----
+!figs/
+!figs/*.png
+
+# ---- ALLOW: Static site (viewer only, no engine code) ----
+!site/
+!site/**
+# But block exported raw data inside site
+site/data/*.json
+
+# ---- ALLOW: Results — summary reports and images only ----
+!results/
+!results/*.md
+!results/*.png
+!results/*.json
+# Block raw numpy arrays, GDS, HDF5, topology data
+results/*.npy
+results/*.npz
+results/*.gds
+results/*.h5
+
+# ---- ALLOW: CI config ----
+!.github/
+!.github/**
+
+# ---- BLOCK: All source code (TRADE SECRET) ----
+engine/
+src/
+scripts/
+tools/
+library/
+configs/
+tests/
+
+# ---- BLOCK: All design files (TRADE SECRET) ----
+*.gds
+*.h5
+*.npy
+*.npz
+layouts/
+
+# ---- BLOCK: Optimization logs & parameters ----
+*.csv
+optimization_log.txt
+sewa_opt_log.csv
+
+# ---- BLOCK: Build artifacts ----
+*.egg-info/
+__pycache__/
+*.pyc
+*.pyo
+dist/
+build/
+.eggs/
+
+# ---- BLOCK: Python files (no source leaks) ----
+*.py
+
+# ---- BLOCK: Docker / devops internals ----
+Dockerfile
+Makefile
+
+# ---- BLOCK: Bundles & archives ----
+*.zip
+*.tar.gz
+*.tgz
+
+# ---- BLOCK: Run data & working dirs ----
+runs/
+artifacts/
+data/
+results_2d/
+results_weight_*/
+mega_*/
+onecmd_*/
+sanity_*/
+ip/
+paper/
+products/
+outreach/
+videos/
+
+# ---- BLOCK: Misc sensitive ----
+*.pdf
+*.h5
+Golden_Reference_RevA.h5
+FINAL_SUMMARY.txt
+SEWA_IDENTITY.md
+progress.md
+*.sh

@@ -1,0 +1,101 @@
+PROPRIETARY SOFTWARE LICENSE AND TRADE SECRET NOTICE
+
+Copyright (c) 2025-2026 Carmen Mitchell. All Rights Reserved.
+
+CONFIDENTIAL AND TRADE SECRET
+
+This software, including all source code, object code, algorithms, designs,
+architecture, documentation, GDS files, simulation data, optimization
+parameters, and any related materials (collectively, the "Software"), constitutes
+confidential trade secret information owned exclusively by Carmen Mitchell
+("Owner").
+
+1. NO LICENSE GRANTED
+
+   No license, right, or interest in the Software is granted to any person or
+   entity by possession, access, or receipt of the Software. Viewing this
+   notice does not constitute a license grant.
+
+2. PROHIBITED ACTS
+
+   Without the prior written consent of the Owner, no person or entity may:
+
+   a. Copy, reproduce, duplicate, or replicate the Software in whole or in part;
+   b. Modify, adapt, translate, or create derivative works based on the Software;
+   c. Distribute, publish, display, sublicense, sell, lease, rent, lend, or
+      otherwise transfer the Software to any third party;
+   d. Reverse engineer, decompile, disassemble, or otherwise attempt to derive
+      the source code, algorithms, or architecture of the Software;
+   e. Use the Software for any purpose, including but not limited to commercial,
+      academic, research, personal, or evaluation purposes;
+   f. Remove, alter, or obscure any proprietary notices, labels, or marks on
+      the Software;
+   g. Benchmark, analyze, or compare the Software or its output against
+      competing products or publish any performance data derived from the
+      Software;
+   h. Train any machine learning model, artificial intelligence system, or
+      automated tool on the Software or its outputs.
+
+3. TRADE SECRET PROTECTION
+
+   The Software embodies trade secrets as defined under the Defend Trade Secrets
+   Act of 2016 (18 U.S.C. 1836 et seq.) and applicable state trade secret laws,
+   including but not limited to the Uniform Trade Secrets Act as adopted by the
+   relevant jurisdiction. The Owner has taken reasonable measures to maintain the
+   secrecy of the Software.
+
+   Unauthorized acquisition, disclosure, or use of the Software may give rise to
+   claims under:
+
+   a. The Defend Trade Secrets Act (18 U.S.C. 1831-1839), which provides for
+      civil remedies including injunctive relief, damages, and attorney fees,
+      and criminal penalties including fines up to $5,000,000 and imprisonment
+      up to 10 years;
+   b. The Economic Espionage Act (18 U.S.C. 1831), if misappropriation benefits
+      a foreign government or agent;
+   c. Applicable state trade secret statutes;
+   d. The Computer Fraud and Abuse Act (18 U.S.C. 1030), if access was
+      unauthorized;
+   e. Copyright infringement under 17 U.S.C. 501 et seq.
+
+4. PATENT NOTICE
+
+   The Software and associated designs are the subject of one or more pending
+   patent applications, including but not limited to "Geometry-Protected
+   Photonic Metamaterial Interconnects" (provisional patent application filed
+   February 20, 2026). Patent pending.
+
+5. INJUNCTIVE RELIEF
+
+   The Owner shall be entitled to seek immediate injunctive relief, without the
+   requirement of posting a bond, in any court of competent jurisdiction to
+   prevent any actual or threatened breach of this notice, in addition to any
+   other remedies available at law or in equity.
+
+6. NO WARRANTY
+
+   THE SOFTWARE IS PROVIDED ON A STRICTLY CONFIDENTIAL BASIS. THE OWNER MAKES
+   NO WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+   WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+   NONINFRINGEMENT.
+
+7. GOVERNING LAW
+
+   This notice shall be governed by and construed in accordance with the laws
+   of the State of New York, without regard to conflict of law principles. Any
+   dispute arising under this notice shall be subject to the exclusive
+   jurisdiction of the state and federal courts located in New York County,
+   New York.
+
+8. SEVERABILITY
+
+   If any provision of this notice is held to be unenforceable, the remaining
+   provisions shall continue in full force and effect.
+
+9. ENTIRE AGREEMENT
+
+   This notice constitutes the entire agreement regarding the confidentiality
+   and proprietary nature of the Software and supersedes all prior
+   understandings with respect to the same.
+
+For licensing inquiries, contact the Owner directly.
