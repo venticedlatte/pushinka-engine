@@ -6,7 +6,7 @@ Photonic neural network chip that does AI inference using light instead of elect
 
 Every photonic computing startup ($4.4B Lightmatter, $3.75B Ayar Labs, $100M Luminous) targets data centers. Nobody builds photonic AI for space. We do.
 
-Patent pending: *Geometry-Protected Photonic Metamaterial Interconnects* (PPA filed February 2026).
+Patent pending: *Geometry-Protected Photonic Metamaterial Interconnects* (U.S. Provisional Application No. 63/987,333).
 
 ---
 
